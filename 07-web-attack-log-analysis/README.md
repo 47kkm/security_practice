@@ -1,4 +1,4 @@
-# web-attck-log-analysis
+# web-attack-log-analysis
 
 ## 1. 목적
 
@@ -37,7 +37,7 @@ $ sudo tail -f /var/log/httpd/access_log
 http://[ec2 public ip]/?id=a' OR '1'='1
 ```
 ![img02](images/img02.png)
-- 특수문자가 excape 처리된 SQL Injection 형태의 url 이 요청되었음을 로그를 통해 확인할 수 있다.
+- 특수문자가 escape 처리된 SQL Injection 형태의 url 이 요청되었음을 로그를 통해 확인할 수 있다.
 - `%27` --> single quote('), %20 --> space( ) 이므로 디코딩 결과 `id=' OR '1'='1`
 - 항상 참이 되는 조건을 만들어 인증 우회를 시도하는 SQL Injection 공격 패턴으로 파악할 수 있다.
 
@@ -62,7 +62,7 @@ http://[ec2 public ip]/admin
 http://[ec2 public ip]/?q=<script>alert(1)</script>
 ```
 ![img04](images/img04.png)
-- 특수문자가 excape 처리된 XSS 형태의 url 이 요청되었음을 로그를 통해 확인할 수 있다.
+- 특수문자가 escape 처리된 XSS 형태의 url 이 요청되었음을 로그를 통해 확인할 수 있다.
 
 cf) XSS
 - 웹사이트에 악성 스크립트를 삽입해서 사용자 환경에서 해당 스크립트를 실행시켜 악의적 행위를 수행

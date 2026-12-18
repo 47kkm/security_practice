@@ -20,7 +20,7 @@
 ### 4. [web-server-security-hardening](./04-web-server-security-hardening/README.md)
   - Apache 웹서버 보안 취약점 분석
   - 기본적인 보안 설정
-### 5. [linux-serve-security-hardening](./05-linux-server-security-check/README.md)
+### 5. [linux-server-security-check](./05-linux-server-security-check/README.md)
   - 다양한 명령어를 이용한 서버 보안 점검
 ### 6. [ssh-attack-log-analysis](./06-ssh-attack-log-analysis/README.md)
   - ssh 서버 공격 시뮬레이션과 로그 분석

@@ -1,4 +1,4 @@
-# ssh-attck-log-analysis
+# ssh-attack-log-analysis
 
 ## 1. 목적
 
